@@ -7,7 +7,7 @@ class Program{
 
         Console.WriteLine("Группа: ИСП-232");
         Console.WriteLine($"Текущая дата и время: {DateTime.Now}");
-        
+
         while (true)
         {
             Console.WriteLine("\nМеню:");
@@ -19,9 +19,25 @@ class Program{
 
             string? choice = Console.ReadLine();
 
-            if (choice == "4")
+            if (choice == "1")
+            {
+                Console.WriteLine("Катаржин Григорий Михайлович");
+            }
+            else if (choice == "2")
+            {
+                Console.WriteLine("ИСП-232");
+            }
+            else if (choice == "3")
+            {
+                Console.WriteLine(DateTime.Now);
+            }
+            else if (choice == "4")
             {
                 break;
+            }
+            else
+            {
+                Console.WriteLine("Неверный выбор.");
             }
         }
     }
